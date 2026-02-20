@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "242128141666",
+    "project_id": "abhi-chat-130cf",
+    "storage_bucket": "abhi-chat-130cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242128141666:android:36ce7de8587274255ec03b",
+        "android_client_info": {
+          "package_name": "com.abhi.duo_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCaBlcu4F3nGkdzHMbGbXJsyAGu3c2Lp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242128141666:android:d760ff7ce98616bd5ec03b",
+        "android_client_info": {
+          "package_name": "com.abhidev.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCaBlcu4F3nGkdzHMbGbXJsyAGu3c2Lp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:242128141666:android:22eec939cd853d1e5ec03b",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCaBlcu4F3nGkdzHMbGbXJsyAGu3c2Lp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,52 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "abhi-chat-130cf",
+          "appId": "1:242128141666:android:36ce7de8587274255ec03b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "abhi-chat-130cf",
+          "appId": "1:242128141666:ios:7a4744fe23d006db5ec03b",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "abhi-chat-130cf",
+          "appId": "1:242128141666:ios:7a4744fe23d006db5ec03b",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "abhi-chat-130cf",
+          "configurations": {
+            "android": "1:242128141666:android:36ce7de8587274255ec03b",
+            "ios": "1:242128141666:ios:7a4744fe23d006db5ec03b",
+            "macos": "1:242128141666:ios:7a4744fe23d006db5ec03b",
+            "web": "1:242128141666:web:8203d670fcda7b725ec03b",
+            "windows": "1:242128141666:web:a317d0643cc919865ec03b"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "source": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "frameworksBackend": {
+      "region": "us-central1"
+    }
+  }
+}
